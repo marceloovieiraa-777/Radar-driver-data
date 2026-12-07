@@ -1,7 +1,7 @@
 {
   "version": "0.6.7",
   "source": "Google Events",
-  "updated_at": "2026-12-07T20:04:12.505654+00:00",
+  "updated_at": "2026-12-07T20:05:40.094257+00:00",
   "total_events": 26,
   "quality": {
     "dates_normalized": 26,
@@ -15,7 +15,7 @@
     "coordinates_osm": 0,
     "coordinates_geoapify": 0,
     "coordinates_learned": 3,
-    "geographic_requests": 19,
+    "geographic_requests": 0,
     "geographic_request_limit": 30,
     "unresolved_venues": [
       "A Casinha Bar",
@@ -53,10 +53,10 @@
       }
     },
     "geocoding_errors": 0,
-    "empty_results": 3,
+    "empty_results": 0,
     "name_mismatches": 39,
     "address_mismatches": 0,
-    "cache_hits": 0,
+    "cache_hits": 19,
     "geocoding_blocked": false,
     "geocoder_configured": true,
     "geocoder_enabled": true,
