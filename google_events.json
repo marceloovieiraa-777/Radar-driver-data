@@ -1,7 +1,7 @@
 {
   "version": "0.6.7",
   "source": "Google Events",
-  "updated_at": "2026-12-07T19:50:16.341690+00:00",
+  "updated_at": "2026-12-07T19:57:20.380799+00:00",
   "total_events": 26,
   "quality": {
     "dates_normalized": 26,
@@ -49,7 +49,7 @@
     "address_mismatches": 0,
     "cache_hits": 0,
     "geocoding_blocked": false,
-    "geocoder_configured": false,
+    "geocoder_configured": true,
     "geocoder_enabled": false,
     "geocoder_provider": "Geoapify",
     "rejections": {},
