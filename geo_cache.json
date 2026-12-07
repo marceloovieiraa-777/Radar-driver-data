@@ -1,4 +1,1028 @@
 {
   "version": "0.6.7",
-  "entries": {}
+  "entries": {
+    "3e0b75952eb4fb291e7590d6cc048d38a448e8201888a2662107cbff222dccd4": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.4805319,
+          "lon": -46.6568069,
+          "name": "Edifício Vibra",
+          "display_name": "Edifício Vibra, Rua José de Figueiredo Seixas, Vila Amélia, São Paulo - SP, 02473-010, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Edifício Vibra"
+          },
+          "address": {
+            "road": "Rua José de Figueiredo Seixas",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "02473-010"
+          }
+        },
+        {
+          "lat": -23.5137889,
+          "lon": -46.6973501,
+          "name": "Vibra Lapa",
+          "display_name": "Vibra Lapa, Rua Luiz Gatti 179, Água Branca, São Paulo - SP, 05038-150, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Vibra Lapa"
+          },
+          "address": {
+            "road": "Rua Luiz Gatti",
+            "house_number": "179",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05038-150"
+          }
+        },
+        {
+          "lat": -23.4766517,
+          "lon": -46.6417468,
+          "name": "Edifício Vibra Santana",
+          "display_name": "Edifício Vibra Santana, Avenida Direitos Humanos 1849, Mandaqui, São Paulo - SP, 02475-001, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Edifício Vibra Santana"
+          },
+          "address": {
+            "road": "Avenida Direitos Humanos",
+            "house_number": "1849",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "02475-001"
+          }
+        },
+        {
+          "lat": -23.632666,
+          "lon": -46.542712,
+          "name": "",
+          "display_name": "Vibra, Utinga, Santo André - Sudeste, 01124-040, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": ""
+          },
+          "address": {
+            "road": "Vibra",
+            "house_number": "",
+            "city": "Santo André",
+            "country_code": "br",
+            "postcode": "01124040"
+          }
+        }
+      ]
+    },
+    "c98147366cc463a116f3a0d6fa4596ed489ec11ec3482a357bb60164eedd7b1e": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.554906,
+          "lon": -46.639338,
+          "name": "Fundação Instituto de Terras do Estado",
+          "display_name": "Fundação Instituto de Terras do Estado, Avenida Brigadeiro Luís Antônio 554, Liberdade, São Paulo - Sudeste, 01318-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Fundação Instituto de Terras do Estado"
+          },
+          "address": {
+            "road": "Avenida Brigadeiro Luís Antônio",
+            "house_number": "554",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01318-000"
+          }
+        },
+        {
+          "lat": -23.5549,
+          "lon": -46.6394552,
+          "name": "Fundação Instituto de Terras do Estado",
+          "display_name": "Fundação Instituto de Terras do Estado, Avenida Brigadeiro Luís Antônio 554, São Paulo - SP, 01318-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Fundação Instituto de Terras do Estado"
+          },
+          "address": {
+            "road": "Avenida Brigadeiro Luís Antônio",
+            "house_number": "554",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01318-000"
+          }
+        },
+        {
+          "lat": -23.5574631,
+          "lon": -46.666134,
+          "name": "Fundação Faculdade de Medicina",
+          "display_name": "Fundação Faculdade de Medicina, Avenida Rebouças 381, Cerqueira César, São Paulo - SP, 05401-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Fundação Faculdade de Medicina"
+          },
+          "address": {
+            "road": "Avenida Rebouças",
+            "house_number": "381",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05401-000"
+          }
+        },
+        {
+          "lat": -23.5519884,
+          "lon": -46.6775592,
+          "name": "Fundação Oconcentro de São Paulo",
+          "display_name": "Fundação Oconcentro de São Paulo, Rua Oscar Freire 2396, Jardim Paulista, São Paulo - SP, 05409-012, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Fundação Oconcentro de São Paulo"
+          },
+          "address": {
+            "road": "Rua Oscar Freire",
+            "house_number": "2396",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05409-012"
+          }
+        },
+        {
+          "lat": -23.5856055,
+          "lon": -46.6102092,
+          "name": "Fundação da Cidade de São Paulo",
+          "display_name": "Fundação da Cidade de São Paulo, Avenida Nazaré, Ipiranga, São Paulo - SP, 04218-970, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Fundação da Cidade de São Paulo"
+          },
+          "address": {
+            "road": "Avenida Nazaré",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04218-970"
+          }
+        }
+      ]
+    },
+    "5735470471035b95a62549c937a67c164996c650acb99a2f328271f9e03098f1": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5458386,
+          "lon": -46.6341588,
+          "name": "Farol Santander São Paulo",
+          "display_name": "Farol Santander São Paulo, Rua João Brícola 24, Sé, São Paulo - SP, 01014-900, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Farol Santander São Paulo"
+          },
+          "address": {
+            "road": "Rua João Brícola",
+            "house_number": "24",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01014-900"
+          }
+        },
+        {
+          "lat": -23.5457763,
+          "lon": -46.6340991,
+          "name": "Edifício Altino Arantes",
+          "display_name": "Edifício Altino Arantes, Rua João Brícola 24, Sé, São Paulo - SP, 01014-900, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Edifício Altino Arantes"
+          },
+          "address": {
+            "road": "Rua João Brícola",
+            "house_number": "24",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01014-900"
+          }
+        }
+      ]
+    },
+    "01c9d3d3b6a9a2db7efa6a5c8920875bb08289b455d04cec051ee0820ae40dc8": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5571955,
+          "lon": -46.6889626,
+          "name": "Azucar Club Latino",
+          "display_name": "Azucar Club Latino, Rua Aspicuelta, Pinheiros, São Paulo - SP, 05433-010, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Azucar Club Latino"
+          },
+          "address": {
+            "road": "Rua Aspicuelta",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05433-010"
+          }
+        }
+      ]
+    },
+    "d376e64a6e016e66edd464522659365a6b44e462801a605f6028afaf274a00d9": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5557691,
+          "lon": -46.6806758,
+          "name": "Predio Santo Antônio",
+          "display_name": "Predio Santo Antônio, Rua João Moura 1156, Jardim Paulista, São Paulo - SP, 05412-002, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Predio Santo Antônio"
+          },
+          "address": {
+            "road": "Rua João Moura",
+            "house_number": "1156",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05412-002"
+          }
+        },
+        {
+          "lat": -23.6562303,
+          "lon": -46.7191156,
+          "name": "Santo Amaro",
+          "display_name": "Santo Amaro, Plataforma 2, Santo Amaro, São Paulo - SP, 04753-060, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Santo Amaro"
+          },
+          "address": {
+            "road": "Plataforma 2",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04753-060"
+          }
+        },
+        {
+          "lat": -23.6556547,
+          "lon": -46.7209734,
+          "name": "Santo Amaro",
+          "display_name": "Santo Amaro, Ciclovia do Rio Pinheiros (Margem Oeste), Jardim São Luís, São Paulo - SP, 04757-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Santo Amaro"
+          },
+          "address": {
+            "road": "Ciclovia do Rio Pinheiros (Margem Oeste)",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04757-000"
+          }
+        }
+      ]
+    },
+    "87a99cfd9418b6ea06b7bdbc07edb6b83b6a1bd09e421ec3e3de6eb70d4ab0da": {
+      "expires": "2026-12-14T20:04:12.505654+00:00",
+      "results": []
+    },
+    "ce81e6fb82011ab48c97119575c35ba362ebf04112bed0fb33c11a437fa1fca5": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5508426,
+          "lon": -46.6308433,
+          "name": "Poupa Tempo",
+          "display_name": "Poupa Tempo, Rua do Carmo, Glicério, São Paulo - SP, 01019-970, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Poupa Tempo"
+          },
+          "address": {
+            "road": "Rua do Carmo",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01019-970"
+          }
+        },
+        {
+          "lat": -23.522534,
+          "lon": -46.694662,
+          "name": "Poupa Tempo Lapa",
+          "display_name": "Poupa Tempo Lapa, Rua Guaicurus 894, Lapa, São Paulo - Sudeste, 05033-001, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Poupa Tempo Lapa"
+          },
+          "address": {
+            "road": "Rua Guaicurus",
+            "house_number": "894",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05033-001"
+          }
+        },
+        {
+          "lat": -23.5223985,
+          "lon": -46.6944411,
+          "name": "Poupa Tempo Lapa",
+          "display_name": "Poupa Tempo Lapa, Rua Guaicurus 894, Lapa, São Paulo - SP, 05033-001, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Poupa Tempo Lapa"
+          },
+          "address": {
+            "road": "Rua Guaicurus",
+            "house_number": "894",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05033-001"
+          }
+        },
+        {
+          "lat": -23.4817676,
+          "lon": -46.6006827,
+          "name": "Novo Tempo",
+          "display_name": "Novo Tempo, Rua Cruz de Malta 1201, Tucuruvi, São Paulo - SP, 02248-001, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Novo Tempo"
+          },
+          "address": {
+            "road": "Rua Cruz de Malta",
+            "house_number": "1201",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "02248-001"
+          }
+        }
+      ]
+    },
+    "4b1d3e7b92e508fe4e3d14c006d778d02a031e2928a7147ac21c806c89ab9534": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5707253,
+          "lon": -46.6445287,
+          "name": "Japan House",
+          "display_name": "Japan House, Avenida Paulista 52, Bela Vista, São Paulo - SP, 01310-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Japan House"
+          },
+          "address": {
+            "road": "Avenida Paulista",
+            "house_number": "52",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01310-000"
+          }
+        },
+        {
+          "lat": -23.544898,
+          "lon": -46.5936009,
+          "name": "Sleep House",
+          "display_name": "Sleep House, Avenida Alcântara Machado 3400, Mooca, São Paulo - SP, 03102-007, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Sleep House"
+          },
+          "address": {
+            "road": "Avenida Alcântara Machado",
+            "house_number": "3400",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03102-007"
+          }
+        },
+        {
+          "lat": -23.5629503,
+          "lon": -46.6908812,
+          "name": "Bike House",
+          "display_name": "Bike House, Rua Cardeal Arcoverde 2062, Pinheiros, São Paulo - SP, 05408-002, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Bike House"
+          },
+          "address": {
+            "road": "Rua Cardeal Arcoverde",
+            "house_number": "2062",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05408-002"
+          }
+        },
+        {
+          "lat": -23.5892049,
+          "lon": -46.6839228,
+          "name": "Rua Leopoldo Couto",
+          "display_name": "Rua Leopoldo Couto de Magalhães Júnior, Vila Olímpia, São Paulo - SP, 04538-082, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Rua Leopoldo Couto"
+          },
+          "address": {
+            "road": "Rua Leopoldo Couto de Magalhães Júnior",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04538-082"
+          }
+        }
+      ]
+    },
+    "48d29afdcc53158a825d743d85727d68dcf2f5bed99f7311827d09d00496a0fa": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.1959464,
+          "lon": -46.9179665,
+          "name": "Praça Professora Maria Ephigenia Coli Ruppert",
+          "display_name": "Praça Professora Maria Ephigenia Coli Ruppert, Samambaia, Jundiaí, SP, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Praça Professora Maria Ephigenia Coli Ruppert"
+          },
+          "address": {
+            "road": "",
+            "house_number": "",
+            "city": "Jundiaí",
+            "country_code": "br",
+            "postcode": ""
+          }
+        }
+      ]
+    },
+    "fab219d208a59977e3db10e5385253a3876c2cf710abde80f1789ea566d62687": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5463921,
+          "lon": -46.6236549,
+          "name": "Instituto Monitor",
+          "display_name": "Instituto Monitor, Avenida Rangel Pestana 1105, Brás, São Paulo - SP, 03001-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Instituto Monitor"
+          },
+          "address": {
+            "road": "Avenida Rangel Pestana",
+            "house_number": "1105",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03001-000"
+          }
+        },
+        {
+          "lat": -23.5598554,
+          "lon": -46.6511885,
+          "name": "Instituto Principia",
+          "display_name": "Instituto Principia, Rua Pamplona 145, Morro dos Ingleses, São Paulo - SP, 01405-100, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Instituto Principia"
+          },
+          "address": {
+            "road": "Rua Pamplona",
+            "house_number": "145",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01405-100"
+          }
+        },
+        {
+          "lat": -23.5690226,
+          "lon": -46.6477257,
+          "name": "Instituto Pasteur",
+          "display_name": "Instituto Pasteur, Avenida Paulista 393, Paraíso, São Paulo - SP, 01311-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Instituto Pasteur"
+          },
+          "address": {
+            "road": "Avenida Paulista",
+            "house_number": "393",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01311-000"
+          }
+        },
+        {
+          "lat": -23.5855572,
+          "lon": -46.6404758,
+          "name": "Instituto Geológico",
+          "display_name": "Instituto Geológico, Rua Joaquim Távora 822, Liberdade, São Paulo - SP, 04015-011, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Instituto Geológico"
+          },
+          "address": {
+            "road": "Rua Joaquim Távora",
+            "house_number": "822",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04015-011"
+          }
+        }
+      ]
+    },
+    "e5fbcc763d78a589d7c14505eb1dad3a6aa17f32b65dc31c22983a8cdc99de3b": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5395248,
+          "lon": -46.6540921,
+          "name": "Krout Bar",
+          "display_name": "Krout Bar, Rua Barão de Tatuí 405, Santa Cecília, São Paulo - SP, 01226-030, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Krout Bar"
+          },
+          "address": {
+            "road": "Rua Barão de Tatuí",
+            "house_number": "405",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01226-030"
+          }
+        },
+        {
+          "lat": -23.5315078,
+          "lon": -46.6564888,
+          "name": "Lola Bar",
+          "display_name": "Lola Bar, Rua Brigadeiro Galvão 469, Santa Cecilia, São Paulo - SP, 01151-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Lola Bar"
+          },
+          "address": {
+            "road": "Rua Brigadeiro Galvão",
+            "house_number": "469",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01151-000"
+          }
+        },
+        {
+          "lat": -23.5643339,
+          "lon": -46.664612,
+          "name": "Flora Bar",
+          "display_name": "Flora Bar, Rua Padre João Manuel 795, Cerqueira César, São Paulo - SP, 01411-001, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Flora Bar"
+          },
+          "address": {
+            "road": "Rua Padre João Manuel",
+            "house_number": "795",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01411-001"
+          }
+        },
+        {
+          "lat": -23.5800914,
+          "lon": -46.6475998,
+          "name": "Blanco Bar",
+          "display_name": "Blanco Bar, Rua Estela 723, Liberdade, São Paulo - SP, 04011-002, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Blanco Bar"
+          },
+          "address": {
+            "road": "Rua Estela",
+            "house_number": "723",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04011-002"
+          }
+        }
+      ]
+    },
+    "97109f758c2c425dae919a76da4ee49f1f63afeae3c2a3c712c98da23f699852": {
+      "expires": "2026-12-14T20:04:12.505654+00:00",
+      "results": []
+    },
+    "393077e8deae8244451b172123185ccb573707ce9933ae88b240c1fb28687c4f": {
+      "expires": "2026-12-14T20:04:12.505654+00:00",
+      "results": []
+    },
+    "ba041271516dfa14c098df0282244107241c7eb6874325530a47f7487828b898": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5382379,
+          "lon": -46.6153113,
+          "name": "Magnólia Lingerie",
+          "display_name": "Magnólia Lingerie, Rua Casimiro de Abreu 182, Brás, São Paulo - SP, 03013-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Magnólia Lingerie"
+          },
+          "address": {
+            "road": "Rua Casimiro de Abreu",
+            "house_number": "182",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03013-000"
+          }
+        },
+        {
+          "lat": -23.5582823,
+          "lon": -46.4979289,
+          "name": "Rua Quinta Da Magnólia, 277",
+          "display_name": "Rua Quinta Da Magnólia, 277, Rua Quinta da Magnólia, Jardim Brasília, São Paulo - SP, 03583-040, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Rua Quinta Da Magnólia, 277"
+          },
+          "address": {
+            "road": "Rua Quinta da Magnólia",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03583-040"
+          }
+        },
+        {
+          "lat": -23.5580061,
+          "lon": -46.4977319,
+          "name": "Rua Quinta Da Magnólia, 244",
+          "display_name": "Rua Quinta Da Magnólia, 244, Rua Quinta da Magnólia, Jardim Brasília, São Paulo - SP, 03583-040, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Rua Quinta Da Magnólia, 244"
+          },
+          "address": {
+            "road": "Rua Quinta da Magnólia",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03583-040"
+          }
+        },
+        {
+          "lat": -23.5567331,
+          "lon": -46.4964426,
+          "name": "Rua Quinta da Magnólia, 50",
+          "display_name": "Rua Quinta da Magnólia, 50, Rua Quinta da Magnólia, Jardim Brasília, São Paulo - SP, 03583-040, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Rua Quinta da Magnólia, 50"
+          },
+          "address": {
+            "road": "Rua Quinta da Magnólia",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "03583-040"
+          }
+        }
+      ]
+    },
+    "530209b306153580209d21677b6a695535878a67bee90d56b7d73e0c43d7395e": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5448651,
+          "lon": -46.6447012,
+          "name": "A Casa do Porco Bar",
+          "display_name": "A Casa do Porco Bar, Rua Araújo 124, Vila Buarque, São Paulo - SP, 01220-020, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "A Casa do Porco Bar"
+          },
+          "address": {
+            "road": "Rua Araújo",
+            "house_number": "124",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01220-020"
+          }
+        },
+        {
+          "lat": -23.6667137,
+          "lon": -46.5427818,
+          "name": "Casinha Bar II",
+          "display_name": "Casinha Bar II, Rua Pirassununga, Vila Valparaíso, Santo André - SP, 09060-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Casinha Bar II"
+          },
+          "address": {
+            "road": "Rua Pirassununga",
+            "house_number": "",
+            "city": "Santo André",
+            "country_code": "br",
+            "postcode": "09060-000"
+          }
+        },
+        {
+          "lat": -22.734116,
+          "lon": -45.571256,
+          "name": "A nossa Casinha no Bosque",
+          "display_name": "A nossa Casinha no Bosque, Avenida Mariane Baumgart 1841, Campos do Jordão - Sudeste, 12460-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "A nossa Casinha no Bosque"
+          },
+          "address": {
+            "road": "Avenida Mariane Baumgart",
+            "house_number": "1841",
+            "city": "Campos do Jordão",
+            "country_code": "br",
+            "postcode": "12460000"
+          }
+        },
+        {
+          "lat": -22.7341159,
+          "lon": -45.5712563,
+          "name": "A nossa Casinha no Bosque",
+          "display_name": "A nossa Casinha no Bosque, Rua Senador Roberto Simonsen 1841, Campos do Jordão - SP, 12460-000, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "A nossa Casinha no Bosque"
+          },
+          "address": {
+            "road": "Rua Senador Roberto Simonsen",
+            "house_number": "1841",
+            "city": "Campos do Jordão",
+            "country_code": "br",
+            "postcode": "12460-000"
+          }
+        },
+        {
+          "lat": -22.7220039,
+          "lon": -45.5648459,
+          "name": "A nossa casinha",
+          "display_name": "A nossa casinha, Rua Eduardo Levy 372, Capivari, Campos do Jordão - SP, 12460-438, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "A nossa casinha"
+          },
+          "address": {
+            "road": "Rua Eduardo Levy",
+            "house_number": "372",
+            "city": "Campos do Jordão",
+            "country_code": "br",
+            "postcode": "12460-438"
+          }
+        }
+      ]
+    },
+    "6a52413d85b7762cbe75baacd1ed7b71af5e7a646d865e8fd78c687c0bac1e37": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.592757,
+          "lon": -46.649348,
+          "name": "Grand Mercure São Paulo Ibirapuera",
+          "display_name": "Grand Mercure São Paulo Ibirapuera, Rua José Ferreira Pinto, São Paulo - SP, 04022-040, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Grand Mercure São Paulo Ibirapuera"
+          },
+          "address": {
+            "road": "Rua José Ferreira Pinto",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04022-040"
+          }
+        }
+      ]
+    },
+    "d3c86ef18e01572b19f12ef2db8131410d90427681d06bd352c51c65eaf44a1c": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5483435,
+          "lon": -46.6321849,
+          "name": "Casa da Imagem",
+          "display_name": "Casa da Imagem, Beco do Pinto, Glicério, São Paulo - SP, 01017-010, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Casa da Imagem"
+          },
+          "address": {
+            "road": "Beco do Pinto",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01017-010"
+          }
+        },
+        {
+          "lat": -23.5479767,
+          "lon": -46.707136,
+          "name": "Casa",
+          "display_name": "Casa, Rua Cordeiro Galvão 90, Vila Ida, São Paulo - SP, 05450-020, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Casa"
+          },
+          "address": {
+            "road": "Rua Cordeiro Galvão",
+            "house_number": "90",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05450-020"
+          }
+        },
+        {
+          "lat": -23.5427096,
+          "lon": -46.6500781,
+          "name": "Santa Casa de São Paulo",
+          "display_name": "Santa Casa de São Paulo, Rua Martinico Prado 112, Vila Buarque, São Paulo - SP, 01221-020, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Santa Casa de São Paulo"
+          },
+          "address": {
+            "road": "Rua Martinico Prado",
+            "house_number": "112",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01221-020"
+          }
+        },
+        {
+          "lat": -23.542994,
+          "lon": -46.649996,
+          "name": "Santa Casa de São Paulo",
+          "display_name": "Santa Casa de São Paulo, Rua Doutor Cesário Motta Júnior 112, Santa Cecilia, São Paulo - Sudeste, 01221-020, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Santa Casa de São Paulo"
+          },
+          "address": {
+            "road": "Rua Doutor Cesário Motta Júnior",
+            "house_number": "112",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "01221-020"
+          }
+        }
+      ]
+    },
+    "5b7e305019e21ea35c27ec7b400653f550c9940b9815a941096c514306dcc389": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -6.7639144,
+          "lon": -37.8630067,
+          "name": "Paulo",
+          "display_name": "Paulo, Pombal, PB, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Paulo"
+          },
+          "address": {
+            "road": "",
+            "house_number": "",
+            "city": "Pombal",
+            "country_code": "br",
+            "postcode": ""
+          }
+        }
+      ]
+    },
+    "3c78f9371525916da4f5cd1abd1c23c298b55094cb18caef7a688d20968a7ee7": {
+      "expires": "2027-01-06T20:04:12.505654+00:00",
+      "results": [
+        {
+          "lat": -23.5879351,
+          "lon": -46.6514106,
+          "name": "Museu de Arte Contemporânea da Universidade de São Paulo",
+          "display_name": "Museu de Arte Contemporânea da Universidade de São Paulo, Avenida Pedro Álvares Cabral 1301, Moema, São Paulo - SP, 04094-050, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Museu de Arte Contemporânea da Universidade de São Paulo"
+          },
+          "address": {
+            "road": "Avenida Pedro Álvares Cabral",
+            "house_number": "1301",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "04094-050"
+          }
+        },
+        {
+          "lat": -23.5597692,
+          "lon": -46.7220744,
+          "name": "Museu de Arte Contemporânea da Universidade de São Paulo",
+          "display_name": "Museu de Arte Contemporânea da Universidade de São Paulo, Corredor do CRUSP, Butantã, São Paulo - SP, 05508-060, Brasil",
+          "category": "building",
+          "type": "amenity",
+          "addresstype": "amenity",
+          "namedetails": {
+            "name": "Museu de Arte Contemporânea da Universidade de São Paulo"
+          },
+          "address": {
+            "road": "Corredor do CRUSP",
+            "house_number": "",
+            "city": "São Paulo",
+            "country_code": "br",
+            "postcode": "05508-060"
+          }
+        }
+      ]
+    }
+  }
 }

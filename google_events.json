@@ -1,7 +1,7 @@
 {
   "version": "0.6.7",
   "source": "Google Events",
-  "updated_at": "2026-12-07T19:57:20.380799+00:00",
+  "updated_at": "2026-12-07T20:04:12.505654+00:00",
   "total_events": 26,
   "quality": {
     "dates_normalized": 26,
@@ -15,7 +15,7 @@
     "coordinates_osm": 0,
     "coordinates_geoapify": 0,
     "coordinates_learned": 3,
-    "geographic_requests": 0,
+    "geographic_requests": 19,
     "geographic_request_limit": 30,
     "unresolved_venues": [
       "A Casinha Bar",
@@ -42,18 +42,212 @@
     "learning_rejected": 0,
     "learning_conflicts": 0,
     "learned_database_size": 3,
-    "geocoding_strategies": {},
+    "geocoding_strategies": {
+      "nome_cidade": {
+        "attempts": 18,
+        "successes": 0
+      },
+      "alias_cidade": {
+        "attempts": 1,
+        "successes": 0
+      }
+    },
     "geocoding_errors": 0,
-    "empty_results": 0,
-    "name_mismatches": 0,
+    "empty_results": 3,
+    "name_mismatches": 39,
     "address_mismatches": 0,
     "cache_hits": 0,
     "geocoding_blocked": false,
     "geocoder_configured": true,
-    "geocoder_enabled": false,
+    "geocoder_enabled": true,
     "geocoder_provider": "Geoapify",
-    "rejections": {},
-    "diagnostics": []
+    "rejections": {
+      "nome_diverge": 39,
+      "fora_da_regiao": 4
+    },
+    "diagnostics": [
+      {
+        "venue": "Vibra São Paulo",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 1,
+        "rejected": {
+          "nome_diverge": 3
+        },
+        "result": "revisao_manual"
+      },
+      {
+        "venue": "Fundação Bienal de São Paulo",
+        "strategy": "nome_cidade",
+        "returned": 5,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 5
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Farol Santander",
+        "strategy": "nome_cidade",
+        "returned": 2,
+        "accepted": 1,
+        "rejected": {
+          "nome_diverge": 1
+        },
+        "result": "revisao_manual"
+      },
+      {
+        "venue": "Azucar Club Cubano",
+        "strategy": "nome_cidade",
+        "returned": 1,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 1
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Santo Role",
+        "strategy": "nome_cidade",
+        "returned": 3,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 3
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Rockambole",
+        "strategy": "nome_cidade",
+        "returned": 0,
+        "accepted": 0,
+        "rejected": {},
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "KOMPLEXO TEMPO",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Leopoldo House",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Ephigenia",
+        "strategy": "nome_cidade",
+        "returned": 1,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 1
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Instituto Gomes Basquete",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Fepa's Bar",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Teatro Grazzy Brugner",
+        "strategy": "nome_cidade",
+        "returned": 0,
+        "accepted": 0,
+        "rejected": {},
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Pink Flamingo SP",
+        "strategy": "nome_cidade",
+        "returned": 0,
+        "accepted": 0,
+        "rejected": {},
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Magnólia",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "A Casinha Bar",
+        "strategy": "nome_cidade",
+        "returned": 5,
+        "accepted": 1,
+        "rejected": {
+          "nome_diverge": 1,
+          "fora_da_regiao": 3
+        },
+        "result": "revisao_manual"
+      },
+      {
+        "venue": "Grand Mercure São Paulo Ibirapuera",
+        "strategy": "nome_cidade",
+        "returned": 1,
+        "accepted": 1,
+        "rejected": {},
+        "result": "revisao_manual"
+      },
+      {
+        "venue": "Casa Aragon",
+        "strategy": "nome_cidade",
+        "returned": 4,
+        "accepted": 0,
+        "rejected": {
+          "nome_diverge": 4
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Museum of Contemporary Art at the University of São Paulo",
+        "strategy": "nome_cidade",
+        "returned": 1,
+        "accepted": 0,
+        "rejected": {
+          "fora_da_regiao": 1
+        },
+        "result": "sem_candidato"
+      },
+      {
+        "venue": "Museum of Contemporary Art at the University of São Paulo",
+        "strategy": "alias_cidade",
+        "returned": 2,
+        "accepted": 2,
+        "rejected": {},
+        "result": "ambiguo"
+      }
+    ]
   },
   "events": [
     {
