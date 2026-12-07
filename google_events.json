@@ -1,23 +1,25 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.5",
   "source": "Google Events",
-  "updated_at": "2026-12-07T16:38:42.948306+00:00",
+  "updated_at": "2026-12-07T17:00:34.008257+00:00",
   "total_events": 26,
   "quality": {
     "dates_normalized": 26,
     "times_normalized": 23,
-    "coordinates_resolved": 8,
-    "complete_events": 6,
-    "quality_percentage": 23.08,
+    "coordinates_resolved": 7,
+    "complete_events": 5,
+    "quality_percentage": 19.23,
     "coordinates_google": 0,
     "coordinates_venues": 4,
-    "coordinates_osm": 4,
+    "coordinates_osm": 3,
+    "coordinates_learned": 0,
     "geographic_requests": 20,
     "unresolved_venues": [
       "A Casinha Bar",
       "ART LOUNGE",
       "Azucar Club Cubano",
       "Casa Aragon",
+      "Ephigenia",
       "Fepa's Bar",
       "Instituto Gomes Basquete",
       "KOMPLEXO TEMPO",
@@ -30,7 +32,12 @@
       "Santo Role",
       "Soho House São Paulo",
       "Teatro Grazzy Brugner"
-    ]
+    ],
+    "new_venues_learned": 3,
+    "learned_venues_reused": 0,
+    "learning_rejected": 0,
+    "learning_conflicts": 0,
+    "learned_database_size": 3
   },
   "events": [
     {
@@ -232,9 +239,9 @@
       "venue": "Ephigenia",
       "city": "",
       "address": "Ephigenia, São Paulo, Brazil",
-      "latitude": -23.1959464,
-      "longitude": -46.9179665,
-      "coordinate_source": "OpenStreetMap",
+      "latitude": null,
+      "longitude": null,
+      "coordinate_source": null,
       "category": "Other",
       "status": "unknown",
       "source": "Google Events",

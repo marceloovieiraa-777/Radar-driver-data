@@ -1,0 +1,32 @@
+{
+  "version": "0.6.5",
+  "source": "Radar Driver Learned",
+  "updated_at": "2026-12-07T17:00:34.008257+00:00",
+  "total_venues": 3,
+  "venues": {
+    "73be1e91dc7c333d15665db6": {
+      "name": "Centro Cultural São Paulo",
+      "address": "Centro Cultural São Paulo, São Paulo, Brazil",
+      "latitude": -23.5706417,
+      "longitude": -46.6401984,
+      "source": "OpenStreetMap",
+      "learned_at": "2026-12-07T17:00:34.008257+00:00"
+    },
+    "b8a167ac1bf8d1137893b604": {
+      "name": "Tendal da Lapa",
+      "address": "Tendal da Lapa, São Paulo, Brazil",
+      "latitude": -23.522004,
+      "longitude": -46.6962236,
+      "source": "OpenStreetMap",
+      "learned_at": "2026-12-07T17:00:34.008257+00:00"
+    },
+    "9fe2479684b7e1ac0190b3f0": {
+      "name": "Sesc Avenida Paulista",
+      "address": "Sesc Avenida Paulista, São Paulo, Brazil",
+      "latitude": -23.5706535,
+      "longitude": -46.6456933,
+      "source": "OpenStreetMap",
+      "learned_at": "2026-12-07T17:00:34.008257+00:00"
+    }
+  }
+}
