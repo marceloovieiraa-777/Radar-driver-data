@@ -1,7 +1,7 @@
 {
-  "version": "0.6.5",
+  "version": "0.6.6",
   "source": "Google Events",
-  "updated_at": "2026-12-07T17:03:24.360490+00:00",
+  "updated_at": "2026-12-07T17:17:15.467122+00:00",
   "total_events": 26,
   "quality": {
     "dates_normalized": 26,
@@ -9,11 +9,12 @@
     "coordinates_resolved": 7,
     "complete_events": 5,
     "quality_percentage": 19.23,
+    "geographic_percentage": 26.92,
     "coordinates_google": 0,
     "coordinates_venues": 4,
     "coordinates_osm": 0,
     "coordinates_learned": 3,
-    "geographic_requests": 17,
+    "geographic_requests": 30,
     "unresolved_venues": [
       "A Casinha Bar",
       "ART LOUNGE",
@@ -37,7 +38,30 @@
     "learned_venues_reused": 3,
     "learning_rejected": 0,
     "learning_conflicts": 0,
-    "learned_database_size": 3
+    "learned_database_size": 3,
+    "geocoding_strategies": {
+      "endereco_completo": {
+        "attempts": 17,
+        "successes": 0
+      },
+      "nome_estabelecimento": {
+        "attempts": 16,
+        "successes": 0
+      },
+      "endereco_simplificado": {
+        "attempts": 1,
+        "successes": 0
+      },
+      "nome_original": {
+        "attempts": 0,
+        "successes": 0
+      }
+    },
+    "geocoding_errors": 0,
+    "name_mismatches": 2,
+    "address_mismatches": 0,
+    "cache_hits": 4,
+    "geocoding_blocked": false
   },
   "events": [
     {
