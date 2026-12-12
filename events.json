@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-12T10:16:11.320833+00:00",
+  "updated_at": "2026-12-12T12:51:55.905525+00:00",
   "radius_km": 50,
-  "total_events": 7,
+  "total_events": 6,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17Ft7z",
-      "name": "SLS Super Crown 2026 Apresentado pela BB Seguros | São Paulo",
-      "date": "2026-12-12",
-      "time": "09:00:00",
-      "datetime": "2026-12-12T12:00:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "Ginásio do Ibirapuera",
-      "city": "",
-      "address": "",
-      "latitude": -23.5779013,
-      "longitude": -46.6562016,
-      "category": "Sports",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17FoA8",
       "name": "Djavan: 50 Anos Só Sucessos - São Paulo",
