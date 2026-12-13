@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-12T22:02:33.623821+00:00",
+  "updated_at": "2026-12-13T01:10:12.493886+00:00",
   "radius_km": 50,
-  "total_events": 6,
+  "total_events": 5,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17FoA8",
-      "name": "Djavan: 50 Anos Só Sucessos - São Paulo",
-      "date": "2026-12-12",
-      "time": "20:00:00",
-      "datetime": "2026-12-12T23:00:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "Mercado Livre Arena Pacaembu",
-      "city": "",
-      "address": "",
-      "latitude": -23.5430813,
-      "longitude": -46.66506529999999,
-      "category": "Music",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17ak7N",
       "name": "SLS Super Crown 2026 Apresentado pela BB Seguros | São Paulo",
