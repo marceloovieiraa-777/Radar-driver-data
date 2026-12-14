@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-13T21:58:14.267026+00:00",
+  "updated_at": "2026-12-14T01:00:40.720251+00:00",
   "radius_km": 50,
-  "total_events": 4,
+  "total_events": 3,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17F3pb",
-      "name": "Djavan: 50 Anos Só Sucessos - São Paulo",
-      "date": "2026-12-13",
-      "time": "20:00:00",
-      "datetime": "2026-12-13T23:00:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "Mercado Livre Arena Pacaembu",
-      "city": "",
-      "address": "",
-      "latitude": -23.5430813,
-      "longitude": -46.66506529999999,
-      "category": "Music",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17afeZ",
       "name": "Ozzmosis | The Cavern Club",
