@@ -1,9 +1,9 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-17T21:32:45.438958+00:00",
+  "updated_at": "2026-12-18T00:26:10.184552+00:00",
   "radius_km": 50,
-  "total_events": 3,
+  "total_events": 4,
   "events": [
     {
       "id": "ZFIMVHtnMZ17afeZ",
@@ -50,6 +50,22 @@
       "latitude": -23.63847,
       "longitude": -46.71997469999999,
       "category": "Arts & Theatre",
+      "status": "onsale",
+      "source": "Ticketmaster"
+    },
+    {
+      "id": "ZFIMVHtnMZ17a3k4",
+      "name": "Ms. Lauryn Hill & Wyclef Jean Celebrate 30 years of Fugees: The Score",
+      "date": "2027-01-16",
+      "time": "21:00:00",
+      "datetime": "2027-01-17T00:00:00Z",
+      "timezone": "America/Sao_Paulo",
+      "venue": "Allianz Parque",
+      "city": "",
+      "address": "",
+      "latitude": -23.5259385,
+      "longitude": -46.6789892,
+      "category": "Music",
       "status": "onsale",
       "source": "Ticketmaster"
     }
