@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-19T00:26:25.187238+00:00",
+  "updated_at": "2026-12-19T03:35:01.529516+00:00",
   "radius_km": 50,
-  "total_events": 4,
+  "total_events": 3,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17afeZ",
-      "name": "Ozzmosis | The Cavern Club",
-      "date": "2026-12-18",
-      "time": "21:30:00",
-      "datetime": "2026-12-19T00:30:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "The Cavern Club",
-      "city": "",
-      "address": "",
-      "latitude": -23.5951293,
-      "longitude": -46.6836749,
-      "category": "Music",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17aKuf",
       "name": "Jota Quest: Segue o Baile | São Paulo",
