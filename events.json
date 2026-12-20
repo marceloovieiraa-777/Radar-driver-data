@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-19T21:25:25.175176+00:00",
+  "updated_at": "2026-12-20T00:16:30.436631+00:00",
   "radius_km": 50,
-  "total_events": 3,
+  "total_events": 2,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17aKuf",
-      "name": "Jota Quest: Segue o Baile | São Paulo",
-      "date": "2026-12-19",
-      "time": "21:00:00",
-      "datetime": "2026-12-20T00:00:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "Suhai Music Hall",
-      "city": "",
-      "address": "",
-      "latitude": -23.6761714,
-      "longitude": -46.6992381,
-      "category": "Music",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17av0J",
       "name": "Gato Galactico - Especial de Natal | Tokio Marine Hall",
