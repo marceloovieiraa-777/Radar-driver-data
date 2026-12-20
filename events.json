@@ -1,26 +1,10 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-20T18:34:28.064476+00:00",
+  "updated_at": "2026-12-20T21:42:27.765102+00:00",
   "radius_km": 50,
-  "total_events": 2,
+  "total_events": 1,
   "events": [
-    {
-      "id": "ZFIMVHtnMZ17av0J",
-      "name": "Gato Galactico - Especial de Natal | Tokio Marine Hall",
-      "date": "2026-12-20",
-      "time": "17:00:00",
-      "datetime": "2026-12-20T20:00:00Z",
-      "timezone": "America/Sao_Paulo",
-      "venue": "Tokio Marine Hall",
-      "city": "",
-      "address": "",
-      "latitude": -23.63847,
-      "longitude": -46.71997469999999,
-      "category": "Arts & Theatre",
-      "status": "onsale",
-      "source": "Ticketmaster"
-    },
     {
       "id": "ZFIMVHtnMZ17a3k4",
       "name": "Ms. Lauryn Hill & Wyclef Jean Celebrate 30 years of Fugees: The Score",
