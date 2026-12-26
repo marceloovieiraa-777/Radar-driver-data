@@ -1,9 +1,9 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-25T21:31:55.674793+00:00",
+  "updated_at": "2026-12-26T00:28:17.541096+00:00",
   "radius_km": 50,
-  "total_events": 1,
+  "total_events": 2,
   "events": [
     {
       "id": "ZFIMVHtnMZ17a3k4",
@@ -17,6 +17,22 @@
       "address": "",
       "latitude": -23.5259385,
       "longitude": -46.6789892,
+      "category": "Music",
+      "status": "onsale",
+      "source": "Ticketmaster"
+    },
+    {
+      "id": "ZFIMVHtnMZ17apkZ",
+      "name": "Saint Levant | São Paulo",
+      "date": "2027-01-24",
+      "time": "20:00:00",
+      "datetime": "2027-01-24T23:00:00Z",
+      "timezone": "America/Sao_Paulo",
+      "venue": "Cine Joia",
+      "city": "",
+      "address": "",
+      "latitude": -23.5528711,
+      "longitude": -46.6360441,
       "category": "Music",
       "status": "onsale",
       "source": "Ticketmaster"
