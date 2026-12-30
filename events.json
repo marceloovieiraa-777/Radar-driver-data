@@ -1,9 +1,9 @@
 {
   "version": "0.4",
   "source": "Ticketmaster",
-  "updated_at": "2026-12-29T21:35:18.231508+00:00",
+  "updated_at": "2026-12-30T00:27:38.121417+00:00",
   "radius_km": 50,
-  "total_events": 3,
+  "total_events": 4,
   "events": [
     {
       "id": "ZFIMVHtnMZ17a3k4",
@@ -43,6 +43,22 @@
       "date": "2027-01-27",
       "time": "21:00:00",
       "datetime": "2027-01-28T00:00:00Z",
+      "timezone": "America/Sao_Paulo",
+      "venue": "Audio",
+      "city": "",
+      "address": "",
+      "latitude": -23.5283715,
+      "longitude": -46.669667,
+      "category": "Music",
+      "status": "onsale",
+      "source": "Ticketmaster"
+    },
+    {
+      "id": "ZFIMVHtnMZ17a3QK",
+      "name": "Freya Skye: Stars Align Tour | São Paulo (Data Extra)",
+      "date": "2027-01-28",
+      "time": "20:45:00",
+      "datetime": "2027-01-28T23:45:00Z",
       "timezone": "America/Sao_Paulo",
       "venue": "Audio",
       "city": "",
